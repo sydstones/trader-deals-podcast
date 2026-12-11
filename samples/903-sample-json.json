@@ -1,0 +1,9 @@
+{
+  "title": "Sample JSON Episode",
+  "slug": "sample-json",
+  "row": 903,
+  "link": "https://example.com/ref/demo",
+  "voice": "en-US-BrianMultilingualNeural",
+  "description": "SAMPLE ONLY. JSON format test. Ad: we earn a commission through https://example.com/ref/demo. Link again https://example.com/ref/demo and https://example.com/ref/demo.",
+  "script": "[intro music] Welcome to the JSON sample. A JSON script holds the title, the notes and the spoken text in one file, and any of the keys can set a voice. [pause] The voice for this one is set in the file itself. Trading involves risk. This is not financial advice."
+}

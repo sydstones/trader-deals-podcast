@@ -1,0 +1,26 @@
+{
+  "episodes": {
+    "901-sample-broker-offer.mp3": {
+      "built": "2026-12-11T16:52:04+00:00",
+      "duration": 39.915102,
+      "hash": "a6f7d78f30a3c3ab499771e123a5f03671d84951ece86b6058ce7b9e3d17c533",
+      "size": 479461,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "902-sample-plain.mp3": {
+      "built": "2026-12-11T16:55:54+00:00",
+      "duration": 20.244898,
+      "hash": "084940fe93a54ee521467fa0df6d248369bdbb31ccd404fcf26419289305ea3e",
+      "size": 243415,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "903-sample-json.mp3": {
+      "built": "2026-12-11T16:52:08+00:00",
+      "duration": 16.74449,
+      "hash": "8d5b2abd1c730d9d93df2ec2cc77be9859a935f90ca28d1b12bce428b496179c",
+      "size": 201404,
+      "voice": "en-US-BrianMultilingualNeural"
+    }
+  },
+  "first_pub": "2026-12-11T10:51:00+00:00"
+}

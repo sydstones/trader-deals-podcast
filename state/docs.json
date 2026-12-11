@@ -1,0 +1,313 @@
+{
+  "episodes": {
+    "50-forexvps.mp3": {
+      "built": "2026-12-11T17:24:28+00:00",
+      "duration": 71.758367,
+      "hash": "e34f7db345023ba7abc7e43f6c5b76b643fe8ebf1275a3430eee5487130ea559",
+      "size": 861573,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "51-ftmo.mp3": {
+      "built": "2026-12-11T17:23:33+00:00",
+      "duration": 73.717551,
+      "hash": "ae0b5fa7a8ef219a6fbfe5fd1d3c22a441da9405ff9604559844f1589ef3e0d9",
+      "size": 885080,
+      "voice": "en-GB-RyanNeural"
+    },
+    "52-funded-trader-markets.mp3": {
+      "built": "2026-12-11T17:23:36+00:00",
+      "duration": 70.138776,
+      "hash": "cafb9a36e28b55a81d6f73672a12a04b256c14a3f90576f75fb59d3eb8cd3760",
+      "size": 842148,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "53-funded-trader-network.mp3": {
+      "built": "2026-12-11T17:23:44+00:00",
+      "duration": 72.986122,
+      "hash": "a8c3f2462e02fd90f2cd95c49ad2c21e62decdd87a893e7134dc367d4cc33cfb",
+      "size": 876318,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "54-funded-trading-plus.mp3": {
+      "built": "2026-12-11T17:25:00+00:00",
+      "duration": 71.758367,
+      "hash": "3f57905f2881ee18bdf66777675c744d795502f76dc79ab0a6b94bf2ec7a04f9",
+      "size": 861581,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "55-funded7.mp3": {
+      "built": "2026-12-11T17:24:32+00:00",
+      "duration": 73.299592,
+      "hash": "f0e5f90a5e498f6c54cdf835496a7b51eb7bd621962878b6c5ec9f430b2274c4",
+      "size": 880066,
+      "voice": "en-GB-RyanNeural"
+    },
+    "56-fundedcobra.mp3": {
+      "built": "2026-12-11T17:25:11+00:00",
+      "duration": 74.997551,
+      "hash": "d255e015656d7aff0c959a124ae65b67715919055a691024c0fb25e769c1969d",
+      "size": 900446,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "57-fundedelite.mp3": {
+      "built": "2026-12-11T17:25:11+00:00",
+      "duration": 75.467755,
+      "hash": "92b3199b4cfd236c81e04d67da4ad34391bc09b4bfc683adda69b5bca06ac034",
+      "size": 906088,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "59-global-prime.mp3": {
+      "built": "2026-12-11T17:25:20+00:00",
+      "duration": 78.315102,
+      "hash": "00fa1f2be3e327e4258204e6bcea6b0da13fa58496c277f13feaed811430603a",
+      "size": 940257,
+      "voice": "en-GB-RyanNeural"
+    },
+    "60-hash-hedge.mp3": {
+      "built": "2026-12-11T17:26:17+00:00",
+      "duration": 76.512653,
+      "hash": "bd238984c586d5e77a6ed30d5cbcbba08a1955333aa3516c221881705582032c",
+      "size": 918623,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "61-kavout.mp3": {
+      "built": "2026-12-11T17:25:41+00:00",
+      "duration": 81.789388,
+      "hash": "540e986d12b67b15d44a7edca9e21bee62b23167677803ef28139a01c8597038",
+      "size": 981943,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "62-koinly.mp3": {
+      "built": "2026-12-11T17:28:08+00:00",
+      "duration": 79.072653,
+      "hash": "832e84c89762a7de9cf260222c24fccf55f8c88e5a5da33e5b00d1db4f8a5543",
+      "size": 949342,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "64-legacy-funded-futures.mp3": {
+      "built": "2026-12-11T17:27:19+00:00",
+      "duration": 75.075918,
+      "hash": "7ded9b1304f2746dbf4fd290a5e9dcd6d285f19cf3031f602c0f261b1c465765",
+      "size": 901394,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "66-lux-trading-firm.mp3": {
+      "built": "2026-12-11T17:29:05+00:00",
+      "duration": 82.416327,
+      "hash": "95d209471779549c271456a1b93d29ac01f45f1f107a7098fcf93358744cc373",
+      "size": 989476,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "67-maven-trading.mp3": {
+      "built": "2026-12-11T17:28:32+00:00",
+      "duration": 75.546122,
+      "hash": "8926b61048bee071b0df310a64f3c28776f99ba782bd51a3a53c88ba70bf3e7e",
+      "size": 907030,
+      "voice": "en-GB-RyanNeural"
+    },
+    "68-moneta-funded.mp3": {
+      "built": "2026-12-11T17:29:41+00:00",
+      "duration": 73.299592,
+      "hash": "b22c0fb0d3f9c38c2dcd2a7dcf1b56035c41747c2c86be63b32165ae79bfb344",
+      "size": 880069,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "69-mubite.mp3": {
+      "built": "2026-12-11T17:29:42+00:00",
+      "duration": 85.86449,
+      "hash": "bf1c9da1b79f4f1b0429fddde97c97130e9d49c00bf3c6c65120ea75c9e0c978",
+      "size": 1030845,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "70-myfundedcapital.mp3": {
+      "built": "2026-12-11T17:31:55+00:00",
+      "duration": 76.225306,
+      "hash": "aef4d9fd2dae05102e33d868026817b5b58fde99ebf983bd8071c8b29ca463b7",
+      "size": 915180,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "71-novatrade.mp3": {
+      "built": "2026-12-11T17:29:49+00:00",
+      "duration": 79.856327,
+      "hash": "5b15dc07988a9368105d55ebdc856f29cdabef216521a2458d3109faebc956e8",
+      "size": 958749,
+      "voice": "en-GB-RyanNeural"
+    },
+    "72-ofp-funding.mp3": {
+      "built": "2026-12-11T17:30:54+00:00",
+      "duration": 70.164898,
+      "hash": "56a737a7e9b9219f42351fe32ffaab8ac17ad608205f3ffa1d68c06552af3aff",
+      "size": 842454,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "73-onestopprop.mp3": {
+      "built": "2026-12-11T17:31:12+00:00",
+      "duration": 74.893061,
+      "hash": "b1df298addc67987f405aefca7174259285350b6664b7774f8121e6fff1757da",
+      "size": 899190,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "74-paid-to-trade.mp3": {
+      "built": "2026-12-11T17:33:59+00:00",
+      "duration": 72.359184,
+      "hash": "13152504f1feb2314f7c2a35c474793825a4e58c978b7bf26bda80d97c42ec14",
+      "size": 868785,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "75-papaya-funding.mp3": {
+      "built": "2026-12-11T17:32:08+00:00",
+      "duration": 81.606531,
+      "hash": "d94aeb9401b9adc6c79272e1ac6d243f19004544173718f826080cf47f3acb92",
+      "size": 979756,
+      "voice": "en-GB-RyanNeural"
+    },
+    "76-pickmytrade.mp3": {
+      "built": "2026-12-11T17:33:15+00:00",
+      "duration": 80.222041,
+      "hash": "ff36fde487ad37ebb8688549a11da0149b494d89cc514ec0e1d55edf07612924",
+      "size": 963140,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "77-pipster.mp3": {
+      "built": "2026-12-11T17:33:36+00:00",
+      "duration": 77.635918,
+      "hash": "b599980bb9640c3752a4caa38f55d0b21182fb284dfe13fac240dee4f9ddebbf",
+      "size": 932106,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "78-scanz.mp3": {
+      "built": "2026-12-11T17:35:13+00:00",
+      "duration": 75.128163,
+      "hash": "d972816d940a5084193f8f3c5b061a908bba9b21caae26bee24a42e8f455b424",
+      "size": 902007,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "79-takecap-ft.mp3": {
+      "built": "2026-12-11T17:34:16+00:00",
+      "duration": 79.699592,
+      "hash": "770e782bdceabb9752da15bad4a3f276d2295c987a6794e9f9ce791dd5c04217",
+      "size": 956867,
+      "voice": "en-GB-RyanNeural"
+    },
+    "80-tanto.mp3": {
+      "built": "2026-12-11T17:34:51+00:00",
+      "duration": 75.075918,
+      "hash": "ae9425af3fdc4db9e8ed3e58121743ba7adb31c5c56d6074880fb97a11bd1274",
+      "size": 901380,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "81-texaris.mp3": {
+      "built": "2026-12-11T17:34:59+00:00",
+      "duration": 74.187755,
+      "hash": "6251a32f3a97480ab0f1fa2f1995fa0442996a7f272d3169a406d38ca86bbe94",
+      "size": 890722,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "82-the-concept-trading.mp3": {
+      "built": "2026-12-11T17:36:37+00:00",
+      "duration": 75.154286,
+      "hash": "38a6328bbdedf0363d9fdcc3c1d1fd40c7da7684277102bc04fa84f1d31c8d2d",
+      "size": 902332,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "84-trademetria.mp3": {
+      "built": "2026-12-11T17:36:01+00:00",
+      "duration": 75.31102,
+      "hash": "cd13aebfca8016e7da7094a164e2ef4576e483c5b4175d53688f1df8246e4070",
+      "size": 904207,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "85-trader2b.mp3": {
+      "built": "2026-12-11T17:36:11+00:00",
+      "duration": 73.195102,
+      "hash": "52e24244e5a45f37b846bf759513cabe5f7e73d994dc086eeaf63a6d79ec3c7b",
+      "size": 878813,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "86-tradereview.mp3": {
+      "built": "2026-12-11T18:01:20+00:00",
+      "duration": 73.090612,
+      "hash": "4fe0d94b91995bfcd9f89447af0340778a2f7dddf99556676595f03ed0925a96",
+      "size": 877562,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "87-tradersconnect.mp3": {
+      "built": "2026-12-11T17:36:53+00:00",
+      "duration": 84.166531,
+      "hash": "902c97f2984c9ebd0e013905259b9f02a0e0e0369fc38237e42e01db5c511494",
+      "size": 1010476,
+      "voice": "en-GB-RyanNeural"
+    },
+    "88-tradersyard.mp3": {
+      "built": "2026-12-11T17:37:26+00:00",
+      "duration": 77.191837,
+      "hash": "d25c5654bf009aad1b9a75b8951f0fa075f1b2f3e9e0475dba5ea848ac34f863",
+      "size": 926775,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "89-tradersync.mp3": {
+      "built": "2026-12-11T18:01:20+00:00",
+      "duration": 75.154286,
+      "hash": "c8d12b4fe9a41b684b4c86ea1ac2e110d460150ae904ce67ace1ce3a2a091416",
+      "size": 902325,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "90-tradesviz.mp3": {
+      "built": "2026-12-11T18:27:15+00:00",
+      "duration": 78.236735,
+      "hash": "1e956d29711c2ad7310a591c70cd487be1e96f440ea21ae27fc2fb25774d76cc",
+      "size": 939314,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "91-tradingview.mp3": {
+      "built": "2026-12-11T18:17:27+00:00",
+      "duration": 82.442449,
+      "hash": "2f8f0bcf91dc6d951f947af1a82923a7b261b22e6bd666757373d152fe0c0196",
+      "size": 989784,
+      "voice": "en-GB-RyanNeural"
+    },
+    "92-trendspider.mp3": {
+      "built": "2026-12-11T18:27:14+00:00",
+      "duration": 78.602449,
+      "hash": "0b53058fd2ea6142d6f00f2b97ec67707e79c31ddb92cfee50e9d06ebca533b6",
+      "size": 943702,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "93-vanta-trading.mp3": {
+      "built": "2026-12-11T18:30:42+00:00",
+      "duration": 77.00898,
+      "hash": "e4f0716e1ee376ca2d3631ad40cc0b5b47c3beb62c696300c78b91a8e9c2b4c9",
+      "size": 924585,
+      "voice": "en-GB-ThomasNeural"
+    },
+    "94-vproptrader.mp3": {
+      "built": "2026-12-11T18:37:08+00:00",
+      "duration": 65.227755,
+      "hash": "ea7c857674387e8f7b17a99d1c0126306b685b6c75503b0082d74cf53af9dbf0",
+      "size": 783206,
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "95-wemastertrade.mp3": {
+      "built": "2026-12-11T18:37:10+00:00",
+      "duration": 83.644082,
+      "hash": "c8d9269e4d67851131dc593c8656661515554421dfccf60a83b6141a8a2cf5b9",
+      "size": 1004206,
+      "voice": "en-GB-RyanNeural"
+    },
+    "96-wencrypto.mp3": {
+      "built": "2026-12-11T18:37:37+00:00",
+      "duration": 67.73551,
+      "hash": "c69c787154cdaaec5ff5116e01b5ef786fdf6e4aad468a1d444a5d3a025bdda6",
+      "size": 813297,
+      "voice": "en-US-BrianMultilingualNeural"
+    },
+    "97-ylos-trading.mp3": {
+      "built": "2026-12-11T18:37:24+00:00",
+      "duration": 79.777959,
+      "hash": "64d5edad7368c173c20debde2a09abf219f278d1f015ae0f59766d8e78018a3f",
+      "size": 957810,
+      "voice": "en-GB-ThomasNeural"
+    }
+  },
+  "first_pub": "2026-12-09T16:00:00+00:00"
+}

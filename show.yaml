@@ -1,0 +1,61 @@
+# Show-level settings. Every value marked REPLACE is a placeholder: change it before publishing.
+# scripts/validate_feed.py warns about placeholders (and fails on them with --strict).
+show:
+  title: "Trader Deals"
+  description: >-
+    Short spoken guides to trading platforms, funded-account programs and the offers they run:
+    what you get, how the rules work and what to watch for. Show notes may contain affiliate links,
+    and we may earn a commission if you order through them. Trading involves risk. This is not financial advice.
+  author: "Trader Deals"
+  owner_name: "Trader Deals"
+  owner_email: "sydney.stones@mail.grokbot.com"   # Spotify and Amazon Music email a verification code to this address
+  language: en
+  copyright: "© 2026 Trader Deals"
+  explicit: false
+  category: Business
+  subcategory: Investing
+  type: episodic
+  disclose_synthetic_voice: true              # adds one honest sentence to the show description
+  base_url: "https://sydstones.github.io/trader-deals-podcast/"
+
+voices:
+  # Rotation pool: episode N uses pool[(N - first_row) % len(pool)], so the choice is stable between runs.
+  rotate: true
+  pool:
+    - en-US-AndrewMultilingualNeural
+    - en-GB-RyanNeural
+    - en-US-BrianMultilingualNeural
+    - en-GB-ThomasNeural
+  rate: "+0%"
+  pitch: "+0Hz"
+  volume: "+0%"
+
+audio:
+  sample_rate: 44100
+  bitrate: 96k          # CBR mono MP3
+  loudnorm: true        # single-pass EBU R128 style levelling, about -19 LUFS (mono)
+
+episodes:
+  first_row: 50                  # sheet row of the first episode; also the offset into brands-50-97.csv
+  explicit: false
+  interval_minutes: 60           # pubDate spacing (minutes) between episode numbers; keeps all 44 in the past
+  append_link_to_notes: true     # add "Link: <url>" to the notes if the script's notes do not contain its link
+  url_spoken: "the link in the show notes"
+  forbidden_in_speech:           # build stops if any of these appear in the spoken text (case-insensitive)
+    - tradinglookup
+  spoken_headings:               # when a script has one of these sections, ONLY that section is read
+    - spoken script
+  non_spoken_headings:           # sections with these headings are show notes or internal, never read aloud
+    - show notes
+    - description
+    - links
+    - link
+    - disclosure
+    - compliance
+    - metadata
+    - notes
+    - sources
+    - credits
+    - pinned comment
+    - production notes
+    - internal
